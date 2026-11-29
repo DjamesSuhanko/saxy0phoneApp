@@ -165,6 +165,23 @@
     "info": "Toque peças na sala de apresentações Apófis. Nesse pacote estão disponíveis:\n\n- A Maldição do Faraó\n- A Múmia Desastrada\n- Ao Luar do Nilo\n- Ballet égyptien — Allegretto\n- Corrida pelas Pirâmides\n- O Camelo Dançarino\n- O Escaravelho Fugitivo\n- O Mistério da Esfinge\n- O Tesouro de Tutancâmon\n- The Streets of Cairo",
     "sha256": "98fb29eb37927f270c7273aebf9a2c6f3341b0fb1f768eef94ecf03efe1f6d1a",
     "sizeBytes": 3126237
-   }
+   },
+   {
+    "id": "cartoonhall",
+    "type": "performance_venue",
+    "environment": "surface",
+    "name": "Cartoon Hall",
+    "version": "1.0.0",
+    "access": "paid",
+    "billing": {
+      "productId": "cartoonhall",
+      "purchaseOptionId": "compra-unica"
+    },
+    "url": "https://saxy0phone.clavesol.com.br/concertos/pacotes/cartoonhall.zip",
+    "imageUrl": "https://saxy0phone.clavesol.com.br/concertos/pacotes/cartoonhall.webp",
+    "info": "Toque peças no Cartoon Hall, com clássicos associados aos desenhos animados e melodias de situações cômicas. Nesse pacote estão disponíveis:\n\n- O Barbeiro de Sevilha — Abertura\n- Bêbado\n- Cair das Escadas\n- Can-can — Galope Infernal\n- Cavalgada das Valquírias\n- Dança das Horas\n- Dança dos Comediantes\n- Dança Húngara nº 5\n- Danúbio Azul\n- Träumerei — Devaneio\n- Equilíbrio\n- Escorregar\n- O Espirro Incontrolável\n- Fígaro — Largo al Factotum\n- Guilherme Tell — Galope final\n- Levantando Desajeitado\n- O Morcego — Abertura\n- Perseguição Desenfreada\n- Na Ponta dos Pés\n- No Salão do Rei da Montanha\n- Sonho de Amor nº 3\n- O Grande Susto\n- Tropeçar\n- Valsa do Minuto\n- O Voo do Besouro",
+    "sha256": "682e2ca180a48fca6f16cc205711c5dac25a6b5516913119a26e7ce33e17daec",
+    "sizeBytes": 1735722
+  }
   ]
 }
