@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
-  "pacotes": [
+  "pacotes": [    
     {
       "id": "concert_hall",
       "type": "performance_venue",
+      "environment": "surface",
       "name": "Sala de Concertos",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "access": "free",
       "url": "https://saxy0phone.clavesol.com.br/concertos/pacotes/concert_hall.zip",
       "imageUrl": "https://saxy0phone.clavesol.com.br/concertos/pacotes/concert_hall.webp",
-      "info": "Toque peças na Sala de Concerto. Nesse pacote estão disponíveis:\n\n- Tema Disney\n- 2 melodias autorais\n\nNivel do pacote: Newbie",
-      "sha256": "d58c4437db0c95ba7df20c072969c042d234faa29ab609f78ca5065c1649e98a",
-      "sizeBytes": 1905602
+      "info": "Toque peças na Sala de Concertos. Nesse pacote estão disponíveis:\n\n- Primeira luz\n- Passeio ao entardecer\n- Disney CM\n- Canon in D\n- Carol of the Bells\n- Czardas\n- Mozart\n- Noturno de Chopin\n- Ode to Joy\n- Fur Elise",
+      "sha256": "29d60a9f61f90c73a90ea32dea9426b0fe353dabbc8a5a3dca241023e1a2e10b",
+      "sizeBytes": 2706573
     },
     {
       "id": "party_hall",
